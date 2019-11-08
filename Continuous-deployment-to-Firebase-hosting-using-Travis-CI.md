@@ -8,27 +8,6 @@ Continuous deployment to Firebase hosting using Travis CI
 
 4 In .travis.yml file, write the following configuration:
 	
-language: node_js
-	
-Node_js:	
-- 11	
-before_install:	
-- curl --compressed -o- -L https://yarnpkg.com/install.sh | bash	
-- export PATH="$HOME/.yarn/bin:$HOME/.config/yarn/global/node_modules/.bin:$PATH"	
-- yarn global add firebase-tools	
-install:	
-- yarn install	
-- CI=false yarn build	
-cache:	
-  directories:	
-  - node_modules	
-deploy:	
-  skip_cleanup: true	
-  provider: script	
-  script: bash scripts/deploy.sh	
-  on:	
-branch: master
-
 In this YAML file, the 11 refers to the version of nodejs is v11. *
 The before install script tells Travis-ci to install yarn and add yarn to the #path and install firebase-tools into the docker.
 In the install script, use yarn add and yarn build to build the application. The CI=false allows yarn to build running neglecting the warnings as errors. If the application is well coded, this command should be deleted.
