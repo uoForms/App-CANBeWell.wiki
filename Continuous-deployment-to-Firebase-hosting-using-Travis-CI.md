@@ -9,11 +9,16 @@ Continuous deployment to Firebase hosting using Travis CI
 4 In .travis.yml file, write the following configuration:
 	
 In this YAML file, the 11 refers to the version of nodejs is v11. *
+
 The before install script tells Travis-ci to install yarn and add yarn to the #path and install firebase-tools into the docker.
+
 In the install script, use yarn add and yarn build to build the application. The CI=false allows yarn to build running neglecting the warnings as errors. If the application is well coded, this command should be deleted.
+
 The cache directories will allow Travis ci to keep the node_modules in the Docker which will save the compiling time.
 And yarn test will run at the end of the install automatically. Any unit test should be added respectively following the naming rules in order to let Travis ci run these tests automatically.
+
 In the deploy scripts, the official document offers a method for firebase, and the deploy key can be encrypted by Travis-ci and stored in the YAML file. However, this doesn’t work, probably because of the updating of the deploy method of the firebase. Here using a traditional way using a bash script to deploy it just the same as typing a command in bash to deploy the application which is straightforward. And the on master let the deployment only happens after the merge to the master.
+
 The skip_clean: true is forbid the auto clean up after yarn test, let the build folder for deployment stored temporarily in docker before deployment.
 
 5. As the traditional bash script way to deploy the application, simply configured the scripts/deploy.sh as:
