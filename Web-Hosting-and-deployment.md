@@ -1,4 +1,3 @@
-This App is deployed to firebase, the website address is:
-https://canbewell-uottawa.firebaseapp.com
+https://github.com/uoForms/QF-React/wiki/Hosting-a-web-application-on-firebase
 
-By introducing Travis-CI, this project is tested and build automatically. Furthermore, after every PR to master, the build of the master is deployed to firebase automatically.
+Check the WIKI
