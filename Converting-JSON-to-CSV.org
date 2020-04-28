@@ -1,6 +1,10 @@
 Converting JSON to CSV
 
-This is an independent project in "uoforms/export-canbewell" repo.
+This is an independent project in "uoforms/export-canbewell" repo: https://github.com/uoForms/export-canbewell
+
+And have been deployed into:
+https://export-canbewell-prod.web.app/
+https://export-canbewell-test.web.app/
 
 The basic idea is read JSON from firebase using its Web API: https://firebase.google.com/docs/database/web/read-and-write.
 
