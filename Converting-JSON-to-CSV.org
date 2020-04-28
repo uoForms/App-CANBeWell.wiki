@@ -1,0 +1,41 @@
+Converting JSON to CSV
+
+This is an independent project in "uoforms/export-canbewell" repo.
+
+The basic idea is read JSON from firebase using its Web API: https://firebase.google.com/docs/database/web/read-and-write.
+
+For the future, firebase can also used as a server offering RestfulAPI: https://firebase.google.com/docs/database/rest/retrieve-data
+
+In our project, The Firebase Realtime Database has a native export function which allows the user to export the entire tree-shape data into JSON. With this function, it is not too difficult to convert the JSON into a CSV file. However, it is still preferred if there is a module that can read the records filtering by the selected date and covert the JSON into CSV file automatically.
+
+To implement this function, firstly the firebase configuration should also be saved in the new project in "firebase.js". The setting should be the same as the same file in this repo.
+
+Then a function to read out the data from Firebase is firstly designed namely getReport() using Firebase API, the code is shown in App.jsx:
+
+*getReports = () => {*
+    *console.log( this.formatDate(this.state.startDate));*
+    *var rootRef = db.ref()*
+      *.orderByKey()*
+      *.startAt( this.formatDate(this.state.startDate))*
+      *.endAt( this.formatDate(this.state.endDate));*
+    *let resultData = [];*
+
+    *rootRef.on('child_added', function (snapshot) {*
+      *// Store all the labels in array*
+      *snapshot.forEach(function (childSnapshot) {*
+        *resultData.push(childSnapshot.val());*
+      *})*
+    *});*
+    *this.setState({*
+      *rowData: resultData,*
+    *});*
+    *console.log(resultData)*
+  *}*
+ 
+
+After reading the data, an open-source library named “react-json-to-csv” is imported to convert the data object into CSV files under the CSVDownload tag, the code is also in App.jsx:
+
+*<button className="export" onClick={this.getReports}>Read Data From Firebase</button>*
+          *<CSVDownload data = {this.state.rowData} />*
+ 
+
