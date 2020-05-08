@@ -1,1 +1,19 @@
 Welcome to the CanBeWell wiki!
+This is Version 1.0 for CanBeWell (https://github.com/CANBeWell/web).
+
+**main website:** (Statistics of this site are being collected)
+https://canbewell-uottawa.firebaseapp.com/
+**Test website:**
+https://canbewell-test.web.app/
+-----------------------------------------
+***
+**Tableau Dashboards:**
+1- User Tracking:
+https://public.tableau.com/profile/canbewell#!/vizhome/CanBeWell_Production_202004_2/UserTracking
+2- Sessions:
+https://public.tableau.com/profile/canbewell#!/vizhome/CanBeWell_Production_202004_2/Sessions
+3- Complete Analytics:
+https://public.tableau.com/profile/canbewell#!/vizhome/CanBeWell_Complete_Analytics/CompleteAnalytics
+
+
+
