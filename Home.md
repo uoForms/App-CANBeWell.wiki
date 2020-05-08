@@ -5,7 +5,6 @@ This is Version 1.0 for CanBeWell (https://github.com/CANBeWell/web).
 https://canbewell-uottawa.firebaseapp.com/
 **Test website:**
 https://canbewell-test.web.app/
------------------------------------------
 
 **Tableau Dashboards:**
 1- User Tracking:
