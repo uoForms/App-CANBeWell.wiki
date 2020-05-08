@@ -1,5 +1,5 @@
 Welcome to the CanBeWell wiki!
-This is Version 1.0 for CanBeWell (https://github.com/CANBeWell/web).
+This is Version 1.0 (May 2020) for CanBeWell (https://github.com/CANBeWell/web).
 
 **main website:** (Statistics of this site are being collected)
 https://canbewell-uottawa.firebaseapp.com/
@@ -14,5 +14,8 @@ https://public.tableau.com/profile/canbewell#!/vizhome/CanBeWell_Production_2020
 3- Complete Analytics:
 https://public.tableau.com/profile/canbewell#!/vizhome/CanBeWell_Complete_Analytics/CompleteAnalytics
 
+------
+Google Drive:
+https://drive.google.com/drive/folders/1gaRcdu3FKKbGlNVNE9Yo7TtaJQZCwe5R?usp=sharing 
 
 
