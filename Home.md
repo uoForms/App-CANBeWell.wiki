@@ -23,4 +23,4 @@ https://public.tableau.com/profile/canbewell#!/vizhome/CanBeWell_Complete_Analyt
 
 ------
 Instruction of how to start with running CanBeWell on your local machine is here:
-https://drive.google.com/open?id=1r_9wWgzGxmGCsJxLy8vCZz2gJIeNICDY
+https://drive.google.com/open?id=1Exoau-DUfVsxjI3u5nvqiAbVaSx6hFo7
