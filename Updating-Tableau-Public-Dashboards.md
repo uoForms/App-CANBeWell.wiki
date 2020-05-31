@@ -1,4 +1,4 @@
-The dashboard must be updated every week by following the below steps:
+The dashboard must be updated every week on Monday by following the below steps:
 1.	Download the dataset from https://export-csv-canbewell.firebaseapp.com/
 Note – Please select the data range and then click on “Read Data from Firebase” otherwise the dataset will come as blank
 2.	Click Download data
