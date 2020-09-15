@@ -1,7 +1,7 @@
 Welcome to the CanBeWell wiki!
 This is Version 1.0 (May 2020) for CanBeWell (https://github.com/CANBeWell/web).
 
-1. Main website (Production): ( **Before clicking on this link**, be aware that statistics of this site are being collected so please just open it in case you are testing it OR let people who are working on the firebase analytics about your configuration and make sure they will clean your footprints in firebase): https://canbewell-uottawa.firebaseapp.com/
+1. Main website - Production: ( **Before clicking on this link**, be aware that statistics of this site are being collected so please just open it in case you are testing it OR let people who are working on the firebase analytics about your configuration and make sure they will clean your footprints in firebase): https://canbewell-uottawa.firebaseapp.com/
 
 2. Test website: (This website is the test version of the production website) https://canbewell-test.web.app/
 
@@ -9,9 +9,9 @@ This is Version 1.0 (May 2020) for CanBeWell (https://github.com/CANBeWell/web).
 
 
 ------
-Other resources:
+**Other resources:**
 
-Google Drive:
+**Google Drive:**
 https://drive.google.com/drive/folders/1gaRcdu3FKKbGlNVNE9Yo7TtaJQZCwe5R?usp=sharing 
 
 **Tableau Dashboards:**
