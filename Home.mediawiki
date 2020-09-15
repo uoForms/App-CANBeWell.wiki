@@ -1,11 +1,7 @@
 Welcome to the CanBeWell wiki!
 This is Version 1.0 (May 2020) for CanBeWell (https://github.com/CANBeWell/web).
 
-**main website:** (**NOTE:** Statistics of this site are being collected so please just open it in case you are testing it OR let people who are working on the firebase analytics about your configuration and make sure they will clean your footprints in firebase)
-https://canbewell-uottawa.firebaseapp.com/
-
-***
-
+**main website:** (**NOTE:** Statistics of this site are being collected so please just open it in case you are testing it OR let people who are working on the firebase analytics about your configuration and make sure they will clean your footprints in firebase): https://canbewell-uottawa.firebaseapp.com/
 **Test website:**
 https://canbewell-test.web.app/
 **Transgender website:**
