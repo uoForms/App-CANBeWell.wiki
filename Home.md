@@ -1,5 +1,5 @@
-Welcome to the CanBeWell wiki!
-This is Version 1.0 (May 2020) for CanBeWell (https://github.com/CANBeWell/web).
+### Welcome to the CanBeWell wiki!
+This is Version 1.0 (Updated on September 2020) for CanBeWell (https://github.com/CANBeWell/web)
 
 1. Main website - Production: ( **Before clicking on this link**, be aware that statistics of this site are being collected so please just open it in case you are testing it OR let people who are working on the firebase analytics about your configuration and make sure they will clean your footprints in firebase): https://canbewell-uottawa.firebaseapp.com/
 
@@ -19,5 +19,6 @@ Link: https://public.tableau.com/profile/healthcare.project#!/
 
 ------
 FOR NEW MEMBERS:
+
 **Instruction of how to start with running CanBeWell on your local machine:**
 https://drive.google.com/open?id=1Exoau-DUfVsxjI3u5nvqiAbVaSx6hFo7
