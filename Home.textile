@@ -9,12 +9,15 @@ This is Version 1.0 (May 2020) for CanBeWell (https://github.com/CANBeWell/web).
 
 
 ------
+Other resources:
+
 Google Drive:
 https://drive.google.com/drive/folders/1gaRcdu3FKKbGlNVNE9Yo7TtaJQZCwe5R?usp=sharing 
 
-## **Tableau Dashboards:**
+**Tableau Dashboards:**
 Link: https://public.tableau.com/profile/healthcare.project#!/
 
 ------
-## **Instruction of how to start with running CanBeWell on your local machine:**
+FOR NEW MEMBERS:
+**Instruction of how to start with running CanBeWell on your local machine:**
 https://drive.google.com/open?id=1Exoau-DUfVsxjI3u5nvqiAbVaSx6hFo7
