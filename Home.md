@@ -22,3 +22,5 @@ FOR NEW MEMBERS:
 
 **Instruction of how to start with running CanBeWell on your local machine:**
 https://drive.google.com/open?id=1Exoau-DUfVsxjI3u5nvqiAbVaSx6hFo7
+
+**Project walthrough APP Team: https://drive.google.com/drive/u/1/folders/1XQyRHzLMh4Okbwtcm7kCzJ2kNyXNG7av
